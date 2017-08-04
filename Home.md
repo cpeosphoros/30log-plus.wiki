@@ -1,24 +1,27 @@
-![30log-logo](https://github.com/Yonaba/30log/raw/master/30log-logo.png)
+![30log-logo](https://github.com/cpeoosphoros/30log/raw/master/30log-logo.png)
 
-*30log*, in extenso *30 Lines Of Goodness* is a minified framework for [object-orientation](http://lua-users.org/wiki/ObjectOrientedProgramming) in Lua.
-It provides  *named* and *unnamed classes*, *single inheritance*, *metamethods* and a basic support for _mixins_.  
+*30log*, in extenso *30 Lines Of Goodness* is a minified framework
+for [object-orientation](http://lua-users.org/wiki/ObjectOrientedProgramming) in
+Lua. It provides  *named* and *unnamed classes*, *single inheritance*,
+*metamethods* and a basic support for _mixins_.
+
+*30log-plus* is both a fork from and an extension to 30log, with a focus on
+stronger support for class initialization and mixins support. We have decided to
+keep our changes only to the equivalent of 30log-clean. Those changes will also
+*not* be pull requested into Yonaba's repository, as they slightly deviate from
+his minimalist approach.
 
 ## Installation
 
-Download the [latest stable release](https://github.com/Yonaba/30log/releases) of *30log*.   
-Current release is [1.3.0](https://github.com/Yonaba/30log/releases/tag/30log-1.3.0-1).
+*30log-plus* is available only from https://github.com/cpeosphoros/30log-plus.
+To install it, just clone or download the repository then place it somewhere Lua
+will look for it.
 
-Alternatively, you can also get the latest up-to-date version using [LuaRocks](http://luarocks.org/).
+Then add 30log-plus to your code:
 
-````
-luarocks install 30log
-````
-
-Then, add *30log* in your code.
-
-```lua
-local class = require '30log'
-````
+```
+local class = require '30log-plus'
+```
 
 ## Resources
 
