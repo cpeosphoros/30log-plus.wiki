@@ -53,6 +53,6 @@ instance.
 
 The parameters of `:setup(...)` will be the same passed to `:new(...)`.
 
-If a subclass also implements `:setup(...)`, all setup methods will be run, in
+If a subclass also implements `:setup(...)`, all setup methods will be ran, in
 the order they were inherited. In other words, the super class's setup will be
 ran before the subclass's.
