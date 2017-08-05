@@ -1,4 +1,4 @@
-![30log-plus-logo](https://github.com/cpeoosphoros/30log-plus/raw/master/30log-plus-logo.png)
+![30log-plus-logo](https://github.com/cpeosphoros/30log-plus/raw/master/30log-plus-logo.png)
 
 *30log*, in extenso *30 Lines Of Goodness* is a minified framework
 for [object-orientation](http://lua-users.org/wiki/ObjectOrientedProgramming) in
