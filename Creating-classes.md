@@ -16,19 +16,21 @@ print(Window.name) -- outputs "Window"
 Giving a class a name is optional though.
 
 ```lua
-local unnamedWindow = class() 
+local unnamedWindow = class()
 print(unnamedWindow.name) -- outputs nil
 ````
 
-We can define attributes for any class.  
-Let us define a `width` and a `height` attributes for our `Window` class and assign them values.
+We can define attributes for any class.
+Let us define a `width` and a `height` attributes for our `Window` class and
+assign them values.
 
 ```lua
 Window.width = 150
 Window.height = 100
 ````
 
-*30log* provides a shortcut, for convenience : passing an optional `params` table (with named keys) as a second argument to `class()`.
+*30log* provides a shortcut, for convenience : passing an optional `params`
+table (with named keys) as a second argument to `class()`.
 
 ```lua
 local Window = class("Window", {width = 150, height = 100})
@@ -39,13 +41,18 @@ print(Window.height) -- outputs 100
 ## Named and unnamed classes
 
 When a class has a `name` attribute, it is considered to be a _named class_.
-In that case, calling [tostring](http://www.lua.org/manual/5.3/manual.html#pdf-tostring) or [print](http://www.lua.org/manual/5.3/manual.html#pdf-print) on that class (or any other function which triggers `__tostring` metamethod) returns a string. This string specifies the passed-in object is a *class*, gives its *name* and *memory address*.
+In that case, calling [tostring](http://www.lua.org/manual/5.3/manual.html#pdf-tostring)
+or [print](http://www.lua.org/manual/5.3/manual.html#pdf-print) on that class
+(or any other function which triggers `__tostring` metamethod) returns a string.
+This string specifies the passed-in object is a *class*, gives its *name* and
+*memory address*.
 
 ```lua
 print(Window) -- outputs "class 'Window' (table: 0x0002cdc0)"
 ````
 
-In case the class has not any named defined, it is considered to be an _unnamed class_, and this will be reported by a question mark symbol.
+In case the class has not any named defined, it is considered to be an
+_unnamed class_, and this will be reported by a question mark symbol.
 
 ```lua
 local Window = class(nil, {width = 150, height = 100})

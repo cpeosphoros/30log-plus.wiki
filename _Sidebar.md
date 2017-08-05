@@ -5,6 +5,7 @@
 * [[Metamethods]]
 * [[Subclasses]]
 * [[Mixins]]
+* [[Mixins Plus]]
 * [[Singleton pattern]]
 * [[Library functions]]
 * [[Version history]]

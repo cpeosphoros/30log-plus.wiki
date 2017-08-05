@@ -20,8 +20,9 @@ appWindow:cap()
 print(appWindow.width,appWindow.height) -- outputs 150,100
 ````
 
-Methods can also be called within the class constructor.  
-In the previous example, let us use this feature to automatically cap the window instance dimensions upon instantiation.
+Methods can also be called within the class constructor.
+In the previous example, let us use this feature to automatically cap the window
+instance dimensions upon instantiation.
 
 ```lua
 -- The new class constructor
@@ -43,4 +44,15 @@ Calling `instance:new()` or `instance()` will raise an error.
 appWindow = Window:new()
 aWindow = appWindow:new() -- Creates an error
 aWindow = appWindow()     -- Also creates an error
-````
+```
+
+With *30log-plus*, classes may implement a special method `:setup(...)` which
+will be called on instantiation, but with `self` referring to the class object,
+not the instance being created, before `:init(...)` is called on the new
+instance.
+
+The parameters of `:setup(...)` will be the same passed to ":new(...)".
+
+If a subclass also implements `:setup(...)`, all setup methods will be run, in
+the order they were inherited. In other words, the super class's setup will be
+ran before the subclass's.

@@ -31,5 +31,6 @@ local class = require '30log-plus'
 * [[Metamethods]]
 * [[Subclasses]]
 * [[Mixins]]
+* [[Mixins Plus]]
 * [[Singleton pattern]]
 * [[Library functions]]
