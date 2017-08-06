@@ -130,7 +130,7 @@ As with [chained methods](#chained-methods), if any method in the sequence,
 including the decorated class's, returns false or nil, the chain will be
 interrupted at that point.
 
-## Using both kind of methods
+## Using them together
 
 Chained and intercepting methods may be used together, both within the same
 mixin or different ones.
