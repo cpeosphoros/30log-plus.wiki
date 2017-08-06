@@ -88,4 +88,4 @@ MWindow = Window:extend():without(mixin1, mixin2, mixin3,...)
 MWindow = Window:extend():without(mixin1):without(mixin2):without(mixin3):without(...)
 ````
 
-See also: [Mixins Plus]
+See also: [[Mixins Plus]]
