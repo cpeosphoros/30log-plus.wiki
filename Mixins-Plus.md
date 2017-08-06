@@ -18,7 +18,7 @@ with *30log-plus*.
 
 If present in one or more mixins included with a class, chained methods will be
 executed one after the other, in the order they were included. If the chained
-class also have the same method, it will be executed last, after all the
+class also implements the same method, it will be executed last, after all the
 mixins'.
 
 They are declared in the mixin table as a list with the methods' names, using
