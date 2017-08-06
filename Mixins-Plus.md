@@ -13,8 +13,8 @@ Features included with *30log-plus* are:
 ## Chained Methods
 
 Chained methods provides a way to implement a simple case of the
-[chain-of-responsibility design pattern]
-(https://en.wikipedia.org/wiki/Chain-of-responsibility_pattern) with *30log-plus*.
+[chain-of-responsibility design pattern](https://en.wikipedia.org/wiki/Chain-of-responsibility_pattern)
+with *30log-plus*.
 
 If present in one or more mixins included with a class, chained methods will be
 executed one after the other, in the order they were included. If the chained
