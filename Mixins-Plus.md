@@ -74,7 +74,7 @@ As with classes, mixins may implement a `:setup(...)` method which will be
 called on instantiation, but with `self` referring to the class object, not the
 instance being created, before `:init(...)` is called on the new instance.
 
-The parameters of `:setup(...)` will be the same passed to ":new(...)".
+The parameters of `:setup(...)` will be the same passed to `:new(...)`.
 
 Mixins' setup methods will be ran in the order they were included, *after* the
 class's and its super classes' setup methods, if any.

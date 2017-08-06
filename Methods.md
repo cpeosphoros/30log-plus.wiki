@@ -51,8 +51,8 @@ will be called on instantiation, but with `self` referring to the class object,
 not the instance being created, before `:init(...)` is called on the new
 instance.
 
-The parameters of `:setup(...)` will be the same passed to ":new(...)".
+The parameters of `:setup(...)` will be the same passed to `:new(...)`.
 
-If a subclass also implements `:setup(...)`, all setup methods will be run, in
+If a subclass also implements `:setup(...)`, all setup methods will be ran, in
 the order they were inherited. In other words, the super class's setup will be
 ran before the subclass's.
